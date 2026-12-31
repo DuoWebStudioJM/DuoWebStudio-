@@ -50,7 +50,7 @@ export function Hero() {
 
           <div className="aspect-[4/3] sm:aspect-[5/4] w-full rounded-2xl overflow-hidden bg-[#161616] border border-black/10 flex items-center justify-center">
             <img
-              src="/dupla-hero.webp"
+              src={`${import.meta.env.BASE_URL}dupla-hero.webp`}
               alt="Vinicios Amorin e João Martins - DUO.web"
               className="w-full h-full object-cover object-top"
             />
