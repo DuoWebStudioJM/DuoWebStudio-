@@ -37,7 +37,7 @@ const services = [
   {
     num: "03",
     owner: "vk" as const,
-    ownerLabel: "Vinicios Amorin",
+    ownerLabel: "Vinicios Amorim",
     icon: Megaphone,
     title: "Tráfego & Estratégia",
     desc: "Planejamento de campanhas e posicionamento digital para atrair o público certo e escalar vendas.",
@@ -49,7 +49,7 @@ const services = [
   {
     num: "04",
     owner: "vk" as const,
-    ownerLabel: "Vinicios Amorin",
+    ownerLabel: "Vinicios Amorim",
     icon: Sparkles,
     title: "Identidade & Conteúdo",
     desc: "Visual coeso, design, gestão de redes sociais e edição de vídeo e imagem para passar autoridade.",
