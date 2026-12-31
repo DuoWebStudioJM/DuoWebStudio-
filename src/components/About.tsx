@@ -63,7 +63,7 @@ export function About() {
 
               <div>
                 <h3 className="font-display text-2xl uppercase text-[#212529] leading-tight whitespace-nowrap">
-                  Vinicios Amorin
+                  Vinicios Amorim
                 </h3>
 
                 <p className="text-xs font-semibold text-[#8338EC] uppercase tracking-wider mt-2">
