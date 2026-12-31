@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --color-orange: #fb5607;
+  --color-purple: #8338ec;
+  --color-charcoal: #212529;
+  --color-offwhite: #e9ecef;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-offwhite);
+    color: var(--color-charcoal);
+  }
+
+  body {
+    background-color: var(--color-offwhite);
+    color: var(--color-charcoal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-orange);
+    color: var(--color-offwhite);
+  }
+}
